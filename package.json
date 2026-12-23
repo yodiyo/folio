@@ -32,7 +32,7 @@
     "husky": "^8.0.3",
     "lint-staged": "^13.2.0",
     "npm-run-all": "^4.1.5",
-    "postcss": "^8.4.21",
+    "postcss": "^8.5.23",
     "postcss-cli": "^10.1.0",
     "postcss-custom-media": "^9.1.2",
     "postcss-custom-properties": "^13.1.4",
@@ -43,7 +43,7 @@
     "stylelint-config-prettier": "^9.0.5",
     "stylelint-config-suitcss": "^18.0.0",
     "stylelint-selector-bem-pattern": "^2.1.1",
-    "webpack": "^5.76.2",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.0.1"
   },
   "lint-staged": {
